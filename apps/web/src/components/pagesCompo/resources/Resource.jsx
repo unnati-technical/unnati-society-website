@@ -43,7 +43,7 @@ const Resource = () => {
                 },
                 {
                     title: "Volume 1 - Issue 2",
-                    description: "The second issue will be available here once published.",
+                    description: "Open the second issue",
                     url: "https://heyzine.com/flip-book/5f5e5e973c.html",
                 },
             ],
